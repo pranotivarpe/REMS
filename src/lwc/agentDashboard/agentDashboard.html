@@ -1,0 +1,46 @@
+<template>
+    <lightning-card title={title} icon-name="standard:partner_fund_allocation">
+        <template lwc:if={error}>
+            <p class="slds-text-color_error slds-p-around_small">{error}</p>
+        </template>
+        <template lwc:if={summary}>
+            <template lwc:if={summary.hasAgent}>
+                <div class="slds-grid slds-wrap slds-gutters_x-small slds-p-horizontal_small">
+                    <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                        <div class="tile"><p class="label">Open deals</p><p class="value">{summary.openDeals}</p></div>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                        <div class="tile"><p class="label">Closed deals</p><p class="value">{summary.closedDeals}</p></div>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                        <div class="tile"><p class="label">Revenue</p>
+                            <p class="value"><lightning-formatted-number value={summary.totalRevenue} format-style="currency" currency-code="INR" maximum-fraction-digits="0"></lightning-formatted-number></p>
+                        </div>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                        <div class="tile"><p class="label">Commission</p>
+                            <p class="value"><lightning-formatted-number value={summary.totalCommission} format-style="currency" currency-code="INR" maximum-fraction-digits="0"></lightning-formatted-number></p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="slds-text-heading_small slds-p-around_small">My deals</h3>
+                <template lwc:if={hasDeals}>
+                    <lightning-datatable key-field="Id" data={dealRows} columns={dealColumns}
+                        hide-checkbox-column></lightning-datatable>
+                </template>
+                <template lwc:else><p class="slds-p-horizontal_small">No deals yet.</p></template>
+
+                <h3 class="slds-text-heading_small slds-p-around_small">Upcoming visits</h3>
+                <template lwc:if={hasVisits}>
+                    <lightning-datatable key-field="Id" data={visitRows} columns={visitColumns}
+                        hide-checkbox-column></lightning-datatable>
+                </template>
+                <template lwc:else><p class="slds-p-horizontal_small slds-p-bottom_small">No upcoming visits.</p></template>
+            </template>
+            <template lwc:else>
+                <p class="slds-p-around_small">No Agent record is linked to your user. Open an Agent record and set its User field to you.</p>
+            </template>
+        </template>
+    </lightning-card>
+</template>

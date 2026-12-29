@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Offers on this property" icon-name="standard:contract">
+        <template lwc:if={hasOffers}>
+            <lightning-datatable key-field="Id" data={rows} columns={columns}
+                hide-checkbox-column onrowaction={handleRowAction}></lightning-datatable>
+        </template>
+        <template lwc:else>
+            <p class="slds-p-around_small">No offers yet.</p>
+        </template>
+    </lightning-card>
+</template>

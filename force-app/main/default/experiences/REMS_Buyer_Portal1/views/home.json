@@ -1,0 +1,65 @@
+{
+  "appPageId": "0ece6f47-f292-40c1-9193-611fcf64cdf2",
+  "componentName": "siteforce:sldsOneColLayout",
+  "dataProviders": [],
+  "id": "998fac52-ce4e-4ff0-a9a8-98d4080fce7a",
+  "label": "Home",
+  "regions": [
+    {
+      "id": "af7a140c-7600-4056-a0a4-e68a313453e0",
+      "regionName": "header",
+      "type": "region"
+    },
+    {
+      "components": [
+        {
+          "componentAttributes": {
+            "richTextValue": "<div><p><span style='font-size: 36px;'>Find your next home in Pune</span></p><p><span style='font-size: 16px;'>Browse available properties by area, type and budget.</span></p></div>"
+          },
+          "componentName": "forceCommunity:richTextInline",
+          "id": "951a4600-b8b3-4282-964c-722202795d1f",
+          "renderPriority": "NEUTRAL",
+          "renditionMap": {},
+          "type": "component"
+        },
+        {
+          "componentAttributes": {},
+          "componentName": "c:propertyListings",
+          "id": "7c1e2b3a-5d4f-4e6a-9b8c-1a2b3c4d5e6f",
+          "renderPriority": "NEUTRAL",
+          "renditionMap": {},
+          "type": "component"
+        }
+      ],
+      "id": "1949b4c8-f579-443a-9a47-ea716d6da3c5",
+      "regionName": "content",
+      "type": "region"
+    },
+    {
+      "id": "e8d5ce0a-e298-4f0f-ae53-963dc0e2ad0d",
+      "regionName": "footer",
+      "type": "region"
+    },
+    {
+      "components": [
+        {
+          "componentAttributes": {
+            "customHeadTags": "",
+            "description": "",
+            "title": "Home"
+          },
+          "componentName": "forceCommunity:seoAssistant",
+          "id": "b28e61d4-061c-41cf-924d-0cdb9638c866",
+          "renditionMap": {},
+          "type": "component"
+        }
+      ],
+      "id": "3d148e79-847e-4ceb-8582-adeea9a4d2d8",
+      "regionName": "sfdcHiddenRegion",
+      "type": "region"
+    }
+  ],
+  "themeLayoutType": "Inner",
+  "type": "view",
+  "viewType": "home"
+}

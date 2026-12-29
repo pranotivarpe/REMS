@@ -1,0 +1,50 @@
+<template>
+    <article class="slds-card card">
+        <template lwc:if={hasImage}>
+            <img src={property.Image_URL__c} alt={property.Name} class="photo" />
+        </template>
+        <template lwc:else>
+            <div class="no-photo">
+                <lightning-icon icon-name="utility:home" size="large"></lightning-icon>
+            </div>
+        </template>
+
+        <div class="slds-p-around_small">
+            <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+                <h3 class="slds-text-heading_small slds-truncate" title={property.Name}><a href="#" onclick={openRecord}>{property.Name}</a></h3>
+                <span class={badgeClass}>{property.Status__c}</span>
+            </div>
+            <p class="slds-text-color_weak">{property.Area__c} · {property.Type__c}</p>
+            <p class="price">
+                <lightning-formatted-number value={property.Price__c} format-style="currency"
+                    currency-code="INR" maximum-fraction-digits="0"></lightning-formatted-number>
+            </p>
+            <lightning-button variant="brand" label="Book Visit" onclick={handleBookVisit}
+                disabled={isSold} class="slds-m-top_x-small"></lightning-button>
+        </div>
+
+        <template lwc:if={showModal}>
+            <section role="dialog" aria-modal="true" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                    <div class="slds-modal__header">
+                        <h2 class="slds-text-heading_medium">Book a visit: {property.Name}</h2>
+                    </div>
+                    <div class="slds-modal__content slds-p-around_medium">
+                        <lightning-record-edit-form object-api-name="Visit__c"
+                            onsubmit={handleSubmit} onsuccess={handleSuccess} onerror={handleError}>
+                            <lightning-messages></lightning-messages>
+                            <lightning-input-field field-name="Buyer__c" required></lightning-input-field>
+                            <lightning-input-field field-name="Visit_Date__c" required></lightning-input-field>
+                            <div class="slds-m-top_medium slds-text-align_right">
+                                <lightning-button label="Cancel" onclick={closeModal}></lightning-button>
+                                <lightning-button variant="brand" type="submit" label="Book"
+                                    class="slds-m-left_x-small"></lightning-button>
+                            </div>
+                        </lightning-record-edit-form>
+                    </div>
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+    </article>
+</template>

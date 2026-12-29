@@ -1,0 +1,19 @@
+<template>
+    <c-property-search-filter onfilterchanged={handleFilterChanged}></c-property-search-filter>
+
+    <div class="slds-m-top_small">
+        <template lwc:if={error}>
+            <p class="slds-text-color_error slds-p-around_small">{error}</p>
+        </template>
+        <template lwc:if={isEmpty}>
+            <p class="slds-p-around_medium">No properties match these filters.</p>
+        </template>
+        <div class="slds-grid slds-wrap slds-gutters_small">
+            <template for:each={properties} for:item="p">
+                <div key={p.Id} class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3 slds-p-bottom_small">
+                    <c-property-card property={p}></c-property-card>
+                </div>
+            </template>
+        </div>
+    </div>
+</template>

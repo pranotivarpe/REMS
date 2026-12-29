@@ -1,0 +1,12 @@
+REMS - deploy the 5 LWC components (about 10 minutes)
+
+1. Open VS Code -> File -> Open Folder -> pick this REMS folder.
+2. Open the terminal (Ctrl + `) and install the Salesforce CLI once:
+     npm install -g @salesforce/cli
+3. Log in to your org (a browser opens, log in as pranoti.rems@dev.com):
+     sf org login web --alias rems --instance-url https://devcom117-dev-ed.develop.my.salesforce.com
+4. Deploy:
+     sf project deploy start --source-dir force-app/main/default/lwc --target-org rems
+5. You should see 5 components "Created". RemsController is already in the org.
+
+Then tell Claude "deployed" and it will put them on the pages and build the Experience Site.

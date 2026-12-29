@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Property_Baner</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Property Baner</label>
+        <sharedTo>
+            <group>Baner_Agents</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Area__c</field>
+            <operation>equals</operation>
+            <value>Baner</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Property_Hinjewadi</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Property Hinjewadi</label>
+        <sharedTo>
+            <group>Hinjewadi_Agents</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Area__c</field>
+            <operation>equals</operation>
+            <value>Hinjewadi</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Property_Kharadi</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Property Kharadi</label>
+        <sharedTo>
+            <group>Kharadi_Agents</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Area__c</field>
+            <operation>equals</operation>
+            <value>Kharadi</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Property_Viman_Nagar</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Property Viman Nagar</label>
+        <sharedTo>
+            <group>Viman_Nagar_Agents</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Area__c</field>
+            <operation>equals</operation>
+            <value>Viman Nagar</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Property_Wakad</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Property Wakad</label>
+        <sharedTo>
+            <group>Wakad_Agents</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Area__c</field>
+            <operation>equals</operation>
+            <value>Wakad</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingGuestRules>
+        <fullName>Guest_Can_See_Unsold_Properties</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Guest Can See Unsold Properties</label>
+        <sharedTo>
+            <guestUser>REMS_Buyer_Portal</guestUser>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>notEqual</operation>
+            <value>Sold</value>
+        </criteriaItems>
+        <includeHVUOwnedRecords>false</includeHVUOwnedRecords>
+    </sharingGuestRules>
+</SharingRules>

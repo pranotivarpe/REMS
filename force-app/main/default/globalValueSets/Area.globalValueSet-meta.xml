@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Baner</fullName>
+        <default>false</default>
+        <label>Baner</label>
+    </customValue>
+    <customValue>
+        <fullName>Hinjewadi</fullName>
+        <default>false</default>
+        <label>Hinjewadi</label>
+    </customValue>
+    <customValue>
+        <fullName>Kharadi</fullName>
+        <default>false</default>
+        <label>Kharadi</label>
+    </customValue>
+    <customValue>
+        <fullName>Wakad</fullName>
+        <default>false</default>
+        <label>Wakad</label>
+    </customValue>
+    <customValue>
+        <fullName>Viman Nagar</fullName>
+        <default>false</default>
+        <label>Viman Nagar</label>
+    </customValue>
+    <masterLabel>Area</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

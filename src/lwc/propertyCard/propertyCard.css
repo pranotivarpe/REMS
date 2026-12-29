@@ -1,0 +1,4 @@
+.card { overflow: hidden; }
+.photo { width: 100%; height: 160px; object-fit: cover; display: block; }
+.no-photo { height: 160px; display: flex; align-items: center; justify-content: center; background: #f3f3f3; }
+.price { font-size: 1.1rem; font-weight: 700; margin-top: 0.25rem; }
